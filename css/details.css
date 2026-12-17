@@ -1,0 +1,16 @@
+[hidden]{display:none!important}.copy .eyebrow:empty{display:none}.switch-panels{margin-top:24px}.product-stage .canvas{max-width:250px}.detail .switch{margin-top:0}.detail img{border-radius:16px}.structure-strip{margin-top:44px;background:var(--paper);border-radius:20px;overflow:hidden}.structure-strip img{height:min(64vw,500px);object-fit:contain}.material-stage img{width:100%;aspect-ratio:3;object-fit:contain}.material-stage .note{padding:0 12px}.locator{position:absolute;top:57%;left:34%;border:2px solid #287559;box-shadow:0 0 0 4px #dcece5;width:29px;height:29px;border-radius:50%;transform:translate(-50%,-50%)}.material-stage[data-selected="2"] .locator{top:48%;left:84%}.material-stage[data-selected="1"] .locator{display:none}.story-step .link{align-self:flex-start}.card-preview:focus{outline:2px solid #347e64;outline-offset:3px}.stage,.page-hero figure{touch-action:pan-y}.hero .art img{filter:drop-shadow(0 19px 24px #29423626)}
+@media(max-width:900px){html:not(.js) .navlinks{display:flex;position:static;flex-wrap:wrap;justify-content:center;box-shadow:none;padding:0;gap:12px}html:not(.js) .menu{display:none}html:not(.js) .nav{flex-wrap:wrap}}
+.vent-map { position: relative; }
+.vent-map img { border-radius: 16px; }
+.vent-map span { position: absolute; inset: 20% auto auto 53%; width: 14%; aspect-ratio: 1; border: 2px solid #287559; box-shadow: 0 0 0 3px #dcece5; border-radius: 50%; pointer-events: none; }
+.vent-map[data-zone="1"] span { left: 57%; top: 24%; }
+.vent-map[data-zone="2"] span { left: 69%; top: 21%; }
+.vent-layout .switch-panels .pair { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.vent-layout .switch-panels .stage img { max-height: 250px; }
+.card-original { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; }
+.card-original img { border-radius: 12px; }
+.hero h1 { max-width: none; font-size: clamp(2.4rem, 7.15vw, 7rem); }
+.hero h1 span { display: block; white-space: nowrap; }
+@media (max-width: 640px) { .hero h1 { font-size: clamp(2.25rem, 11vw, 4.65rem); } }
+.pair > *, .story > * { min-width: 0; }
+.hot { touch-action: manipulation; }
